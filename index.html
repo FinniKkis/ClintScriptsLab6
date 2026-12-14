@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Доска комментариев</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <main>
+        <h1>Доска комментариев</h1>
+
+        <form novalidate>
+            <label for="name">Имя <span>2–30 символов</span></label>
+            <input id="name" type="text" placeholder="Ваше имя" required>
+
+            <label for="comment">Комментарий <span>1–200 символов</span></label>
+            <textarea id="comment" rows="4" placeholder="Напишите комментарий" required></textarea>
+
+            <p id="error" role="alert"></p>
+            <button type="submit">Добавить</button>
+        </form>
+
+        <h2 aria-live="polite">Комментарии <span id="count">0</span></h2>
+        <ul id="comments"></ul>
+        <p id="empty">Пока нет комментариев</p>
+    </main>
+    <script src="app.js"></script>
+</body>
+</html>
